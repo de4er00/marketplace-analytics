@@ -1,0 +1,108 @@
+{
+  "accruals": [
+    {
+      "accrual_id": 70010001,
+      "date": "2026-12-05",
+      "unit_number": "0142-0001-1",
+      "type": "sale",
+      "sku": 1648201133,
+      "quantity": 2,
+      "seller_price": {
+        "amount": "1500.00",
+        "currency": "RUB"
+      },
+      "services": [
+        {
+          "name": "commission",
+          "amount": "-300.00"
+        },
+        {
+          "name": "logistics",
+          "amount": "-100.00"
+        },
+        {
+          "name": "ads",
+          "amount": "-150.00"
+        }
+      ]
+    },
+    {
+      "accrual_id": 70010002,
+      "date": "2026-12-07",
+      "unit_number": "0142-0002-1",
+      "type": "sale",
+      "sku": 1648201140,
+      "quantity": 2,
+      "seller_price": {
+        "amount": "1200.00",
+        "currency": "RUB"
+      },
+      "services": [
+        {
+          "name": "commission",
+          "amount": "-288.00"
+        },
+        {
+          "name": "logistics",
+          "amount": "-120.00"
+        },
+        {
+          "name": "ads",
+          "amount": "-80.00"
+        }
+      ]
+    },
+    {
+      "accrual_id": 70010003,
+      "date": "2026-12-09",
+      "unit_number": "0142-0003-1",
+      "type": "sale",
+      "sku": 1648201140,
+      "quantity": 1,
+      "seller_price": {
+        "amount": "1250.00",
+        "currency": "RUB"
+      },
+      "services": [
+        {
+          "name": "commission",
+          "amount": "-125.00"
+        },
+        {
+          "name": "logistics",
+          "amount": "-60.00"
+        },
+        {
+          "name": "ads",
+          "amount": "-40.00"
+        }
+      ]
+    },
+    {
+      "accrual_id": 70010004,
+      "date": "2026-12-10",
+      "unit_number": "0142-0001-1",
+      "type": "return",
+      "sku": 1648201133,
+      "quantity": 1,
+      "seller_price": {
+        "amount": "1500.00",
+        "currency": "RUB"
+      },
+      "services": [
+        {
+          "name": "commission",
+          "amount": "150.00"
+        },
+        {
+          "name": "logistics",
+          "amount": "-70.00"
+        },
+        {
+          "name": "ads",
+          "amount": "0.00"
+        }
+      ]
+    }
+  ]
+}

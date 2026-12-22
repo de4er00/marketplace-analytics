@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "rrdId": 5500001,
+      "srid": "d1.a7f3",
+      "saleDt": "2026-12-06T14:20:00+03:00",
+      "docTypeName": "Продажа",
+      "nmId": 218840517,
+      "quantity": 1,
+      "retailPrice": "1500.00",
+      "commission": "150.00",
+      "deliveryService": "50.00",
+      "advert": "100.00"
+    },
+    {
+      "rrdId": 5500002,
+      "srid": "d1.b91c",
+      "saleDt": "2026-12-08T11:05:00+03:00",
+      "docTypeName": "Продажа",
+      "nmId": 218840533,
+      "quantity": 1,
+      "retailPrice": "1190.00",
+      "commission": "119.00",
+      "deliveryService": "55.00",
+      "advert": "45.00"
+    }
+  ]
+}
